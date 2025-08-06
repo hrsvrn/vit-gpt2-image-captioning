@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+accelerate
+bitsandbytes
+sentencepiece
+safetensors
+huggingface_hub
+flash-attn --no-build-isolation
+pyyaml
+Pillow
+
